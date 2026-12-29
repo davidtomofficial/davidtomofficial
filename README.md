@@ -4,7 +4,7 @@
 
 **Systems, Automation & Software**
 
-[Portfolio](https://davidtomofficial.com/) · [Résumé](https://davidtomofficial.com/resume/) · [LinkedIn](https://www.linkedin.com/in/davidtomofficial/) · [Contact](https://davidtomofficial.com/#contact)
+[Portfolio](https://davidtomofficial.com/) · [Résumé](https://davidtomofficial.com/resume/) · [LinkedIn](https://www.linkedin.com/in/davidtomofficial/) · [Contact](https://davidtomofficial.com/contact/#inquiry)
 
 I build practical tools and document what I learn about systems, automation and software. My current work turns Windows workstation observations into repeatable workflows and readable reports, with source and validation that others can inspect.
 
