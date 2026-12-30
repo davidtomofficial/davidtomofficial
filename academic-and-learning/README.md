@@ -2,13 +2,13 @@
 
 [Back to my profile](../README.md) · [Portfolio](https://davidtomofficial.com/)
 
-I keep this index of historical coursework, independent learning and early personal projects so readers can find the public snapshots and understand their context. Current compatibility, performance and deployment have not been revalidated.
+I started programming with Excel modules, then studied C++, SQL and web development at the College of Southern Nevada. These 17 early projects show how I learned to process data, test algorithms and build small applications. My [current Windows tools](https://github.com/davidtomofficial/Windows-System-Administration) apply those skills to endpoint management.
 
-The [academic-and-learning collection](https://github.com/davidtomofficial/academic-and-learning) is the public home for this material. Its [source manifest](https://github.com/davidtomofficial/academic-and-learning/blob/main/SOURCE-MANIFEST.json) records exact original revisions and retained files; its [rights note](https://github.com/davidtomofficial/academic-and-learning/blob/main/RIGHTS-AND-PROVENANCE.md) explains snapshot coverage and existing notices. The original language repositories retain complete history for reference.
+[Explore three examples](https://github.com/davidtomofficial/academic-and-learning#three-examples-to-explore) · [Browse the collection](https://github.com/davidtomofficial/academic-and-learning) · [Email David Tom](mailto:david.tom@davidtomofficial.com)
 
 ## Coursework
 
-Course and institution names are included only where the inspected source establishes them. A missing course number stays unconfirmed. Original source dates are distinct from later documentation updates.
+These projects date from 2023 and 2024. The course numbers follow the original assignment records.
 
 | Project | Original context | Learning focus | Source |
 | --- | --- | --- | --- |
@@ -30,7 +30,7 @@ The SQL project keeps its script, report and ERD together. The Cafe website is a
 
 ## Independent learning
 
-No course origin is established for these Python experiments.
+I used these Python experiments to explore search automation and natural language processing.
 
 | Project | Original context | Learning focus | Source |
 | --- | --- | --- | --- |
@@ -48,8 +48,6 @@ The community-app source is an independent prototype. It is not an officially re
 
 ## Reading the evidence
 
-The original repositories retain their source history, assignment identifiers, supporting files and existing notices. The public collection contains reviewed snapshots, with partial projects identified in their guides. It adds no new general license. Course-provided tests, third-party images and other excluded material remain in the reference archives with their existing notices. Historical executables are not offered here as verified builds.
-
-Some retained READMEs describe intended performance, memory behavior or compatibility. Treat those as historical claims unless a current source record provides a specific verification result. My current systems work remains in [Windows-System-Administration](https://github.com/davidtomofficial/Windows-System-Administration).
+The [source manifest](https://github.com/davidtomofficial/academic-and-learning/blob/main/SOURCE-MANIFEST.json) records the original revisions. The [rights note](https://github.com/davidtomofficial/academic-and-learning/blob/main/RIGHTS-AND-PROVENANCE.md) explains partial snapshots, exclusions and existing licenses. Original performance and compatibility claims reflect the coursework period.
 
 Source snapshots reviewed November 7, 2026 (UTC).
