@@ -1,43 +1,41 @@
-<a href="https://davidtomofficial.com/"><img align="right" src="https://raw.githubusercontent.com/davidtomofficial/Windows-System-Administration/031daa3fb9dde36782faf4937a9a58f836f3c5d7/Scripts/DeviceCare/brand/dto-header-monogram.svg" width="80" height="80" alt="David Tom Official DT monogram" /></a>
+<a href="https://davidtomofficial.com/"><img align="right" src="https://raw.githubusercontent.com/davidtomofficial/Windows-System-Administration/031daa3fb9dde36782faf4937a9a58f836f3c5d7/Scripts/DeviceCare/brand/dto-header-monogram.svg" width="80" height="80" alt="David Tom Official" /></a>
 
 # David Tom
 
-**Systems, Automation & Software**
+**Systems, Automation & Software · Las Vegas, NV**
 
-[Portfolio](https://davidtomofficial.com/) · [Résumé](https://davidtomofficial.com/resume/) · [LinkedIn](https://www.linkedin.com/in/davidtomofficial/) · [Contact](https://davidtomofficial.com/contact/#inquiry)
+[Portfolio](https://davidtomofficial.com/) · [Résumé](https://davidtomofficial.com/resume/) · [LinkedIn](https://www.linkedin.com/in/davidtomofficial/) · [Email](mailto:david.tom@davidtomofficial.com)
 
-I build practical tools and document what I learn about systems, automation and software. My current work turns Windows workstation observations into repeatable workflows and readable reports, with source and validation that others can inspect.
+I work in endpoint management and IT automation. At Synoptek, nearly 20 IT staff used my PowerShell scripts daily. I also ran weekly software deployments and update checks across approximately 8,000 Windows endpoints.
 
-## Selected Work
+My personal projects explore the decisions technicians face when a PC slows down, an update finishes or a new Windows issue surfaces.
 
-Imaging & Provisioning and DeviceCare are personal development previews in [Windows System Administration](https://github.com/davidtomofficial/Windows-System-Administration). Both currently focus on local inspection and offline reporting.
+## Selected work
 
-### Imaging & Provisioning
+### [DeviceCare](https://github.com/davidtomofficial/Windows-System-Administration/blob/main/Scripts/DeviceCare/README.md)
 
-**Review workstation evidence before planning changes.** The preview collects selected workstation, service and profile observations, compares before/after snapshots, reviews local WIM metadata and can calculate SHA-256 hashes. An offline HTML report keeps findings and incomplete evidence together.
+I built a read-only PowerShell tool that checks memory and free disk space. Its offline report explains each warning and shows when a reading is missing. My next focus is an accessible Windows dashboard.
 
-[Source & scope](https://github.com/davidtomofficial/Windows-System-Administration/blob/main/Scripts/Imaging-Provisioning/README.md) · [Example workflow](https://github.com/davidtomofficial/Windows-System-Administration/blob/main/Scripts/Imaging-Provisioning/docs/PROOF-PACKAGE.md) · [Case study](https://davidtomofficial.com/windows-imaging-provisioning/#personal-development) · [Verified snapshot](https://github.com/davidtomofficial/Windows-System-Administration/blob/1284be142ce12f3ef6713f925b7a34df364b2478/Scripts/Imaging-Provisioning/README.md)
+[See a sample report](https://github.com/davidtomofficial/Windows-System-Administration/blob/main/Docs/examples/devicecare-findings.png) · [Try the support exercise](https://davidtomofficial.com/practice-exercises/devicecare-memory-and-disk-space/) · [Project overview](https://davidtomofficial.com/devicecare/)
 
-### DeviceCare
+### [Imaging & Provisioning](https://github.com/davidtomofficial/Windows-System-Administration/blob/main/Scripts/Imaging-Provisioning/README.md)
 
-**Turn basic device observations into a readable report.** The preview gathers local OS, memory and system-drive observations, checks memory and free-space thresholds, and produces an offline HTML report. Findings distinguish `Observed`, `Review` and `Unknown`; a threshold result is not an overall health certification.
+I use PowerShell to compare a workstation before and after a Windows update. The public preview separates missing information from confirmed changes. I’m working toward a handoff process that verifies the PC, required software and peripherals.
 
-[Source & scope](https://github.com/davidtomofficial/Windows-System-Administration/blob/main/Scripts/DeviceCare/README.md) · [Example workflow](https://github.com/davidtomofficial/Windows-System-Administration/blob/main/Scripts/DeviceCare/docs/PROOF-PACKAGE.md) · [Case study](https://davidtomofficial.com/devicecare/) · [Verified snapshot](https://github.com/davidtomofficial/Windows-System-Administration/blob/1284be142ce12f3ef6713f925b7a34df364b2478/Scripts/DeviceCare/README.md)
+[Review a comparison](https://github.com/davidtomofficial/Windows-System-Administration/blob/main/Scripts/Imaging-Provisioning/README.md#compare-selected-workstation-observations) · [Try the handoff exercise](https://davidtomofficial.com/would-you-hand-off-this-pc/) · [Project overview](https://davidtomofficial.com/windows-imaging-provisioning/#personal-development)
 
-## How I Work
+### [Windows 11 Servicing Watch](https://davidtomofficial.com/windows-11-servicing-watch/)
 
-I define the project scope and use AI-assisted development, source review, explicit test cases and recorded validation. PowerShell implements the Windows workflows, HTML/CSS presents the reports, and Python supports packaging and validation.
+I configured a scheduled ChatGPT workflow to compare Microsoft’s Windows release guidance, flag upgrade blocks and link findings to the original sources. I use it to decide which changes deserve a closer look before planning maintenance.
 
-The [review guide](https://github.com/davidtomofficial/Windows-System-Administration/blob/main/Docs/REVIEWER-GUIDE.md) connects capabilities to source and evidence. The linked verified snapshot passed [Windows Server 2022 CI](https://github.com/davidtomofficial/Windows-System-Administration/actions/runs/42286981032); the [example-workflow record](https://github.com/davidtomofficial/Windows-System-Administration/blob/main/Docs/PROOF-PACKAGES.md#verification-checkpoint) documents the later synthetic proofs and their exact tested revision.
+## How I work
 
-Image deployment, device repair, profile removal and full desktop workflows remain outside the implemented previews. Attended Windows 11 acceptance is still open.
+I design workflows, use AI tools to help write and test code, and check results against expected outcomes. My Windows projects use PowerShell for device checks, HTML and CSS for offline reports, and Python for packaging and validation.
 
-## Coursework & Early Projects
+[Walk through both Windows examples](https://github.com/davidtomofficial/Windows-System-Administration/blob/main/Docs/REVIEWER-GUIDE.md) · [Browse automated tests](https://github.com/davidtomofficial/Windows-System-Administration/actions/workflows/dto-integration-review.yml) · [Explore 17 early projects](https://github.com/davidtomofficial/academic-and-learning)
 
-Explore the [curated historical collection](https://github.com/davidtomofficial/academic-and-learning) or the [17-project index](https://github.com/davidtomofficial/davidtomofficial/blob/main/academic-and-learning/README.md) for coursework, independent learning and early prototypes, with original context and source history.
+## Get in touch
 
-The collection groups C++ and SQL coursework, web coursework, Python learning exercises and early prototypes. Project guides record snapshot coverage and original provenance. Current compatibility has not been revalidated.
+For career opportunities, technical questions or collaboration, email [david.tom@davidtomofficial.com](mailto:david.tom@davidtomofficial.com) or [send a message through my portfolio](https://davidtomofficial.com/contact/#inquiry). I welcome feedback on troubleshooting scenarios, accessibility and PowerShell tests.
 
-## Rights and Permission
-
-The Windows previews are published for portfolio inspection. Covered original material requires explicit written permission unless an applicable existing license, separate written agreement or law permits the activity. Read the [rights and permission notice](https://github.com/davidtomofficial/Windows-System-Administration/blob/main/LICENSE.md). Existing third-party and file-specific licenses remain applicable.
+[Contribution guide](https://github.com/davidtomofficial/Windows-System-Administration/blob/main/CONTRIBUTING.md) · [Windows project permissions](https://github.com/davidtomofficial/Windows-System-Administration/blob/main/LICENSE.md) · [Coursework index](https://github.com/davidtomofficial/davidtomofficial/blob/main/academic-and-learning/README.md)
